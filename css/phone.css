@@ -1,0 +1,21 @@
+@media screen and (max-width: 1190px) {
+    .text-none{
+        display: none;
+    }
+    .nav-cart {
+        margin-right: 2vw;
+    }
+  }
+
+ @media screen and (max-width: 758px) {
+    .icon-none{
+        display: none;
+    }
+    .nav-input{
+        display: none;
+    }
+    .nav-main-div{
+        display: flex;
+        justify-content: space-around;
+    }
+  }
